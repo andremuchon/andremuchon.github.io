@@ -4,11 +4,14 @@ author: André Muchon Neto
 theme: minima
 permalink: /:year/:month/:title/
 
+plugins:
+  - jekyll-redirect-form
+
 # top menu, in this order
 header_pages:
   - about.md
   - writings.md
-  - notes.md
+  - study-notes.md
 
 # notes collection
 collections:
