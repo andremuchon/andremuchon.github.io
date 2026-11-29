@@ -1,5 +1,23 @@
 title: André Muchon Neto
-description: Notes on whatever I'm thinking about :)
+description: Writings and study notes
 author: André Muchon Neto
 theme: minima
 permalink: /:year/:month/:title/
+
+# top menu, in this order
+header_pages:
+  - about.md
+  - writings.md
+  - notes.md
+
+# notes collection
+collections:
+  notes:
+    output: true
+    permalink: /notes/:name/
+
+defaults:
+  - scope:
+      type: notes
+    values:
+      layout: note
