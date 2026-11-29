@@ -5,7 +5,7 @@ theme: minima
 permalink: /:year/:month/:title/
 
 plugins:
-  - jekyll-redirect-form
+  - jekyll-redirect-from
 
 # top menu, in this order
 header_pages:
